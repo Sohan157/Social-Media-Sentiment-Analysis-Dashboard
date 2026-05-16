@@ -1,0 +1,6 @@
+
+venv/
+__pycache__/
+*.pkl
+data/raw/social_media_sentiment.csv
+data/raw/advanced_sentiment_dataset_6000.csv
